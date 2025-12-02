@@ -1,0 +1,117 @@
+# Priority Labels
+- name: "priority: critical"
+  color: "d73a4a"
+  description: "Critical priority - must be addressed immediately"
+
+- name: "priority: high"
+  color: "ff6b6b"
+  description: "High priority - should be addressed soon"
+
+- name: "priority: medium"
+  color: "fbca04"
+  description: "Medium priority - normal priority work"
+
+- name: "priority: low"
+  color: "0e8a16"
+  description: "Low priority - can be addressed when time permits"
+
+# Type Labels
+- name: "bug"
+  color: "d73a4a"
+  description: "Something isn't working"
+
+- name: "enhancement"
+  color: "a2eeef"
+  description: "New feature or request"
+
+- name: "task"
+  color: "1d76db"
+  description: "General task or work item"
+
+- name: "documentation"
+  color: "0075ca"
+  description: "Improvements or additions to documentation"
+
+- name: "refactoring"
+  color: "e99695"
+  description: "Code refactoring"
+
+# Status Labels
+- name: "needs-triage"
+  color: "ededed"
+  description: "Needs to be reviewed and prioritized"
+
+- name: "in-progress"
+  color: "c2e0c6"
+  description: "Currently being worked on"
+
+- name: "blocked"
+  color: "b60205"
+  description: "Blocked by dependencies or other issues"
+
+- name: "on-hold"
+  color: "fef2c0"
+  description: "Work is paused"
+
+- name: "needs-review"
+  color: "fbca04"
+  description: "Awaiting review"
+
+- name: "ready-to-merge"
+  color: "0e8a16"
+  description: "Approved and ready to merge"
+
+# Project Labels
+- name: "project: A"
+  color: "bfdadc"
+  description: "Related to Project A"
+
+- name: "project: B"
+  color: "c5def5"
+  description: "Related to Project B"
+
+- name: "project: C"
+  color: "d4c5f9"
+  description: "Related to Project C"
+
+# Effort Labels
+- name: "effort: small"
+  color: "c2e0c6"
+  description: "Less than 1 day of work"
+
+- name: "effort: medium"
+  color: "fbca04"
+  description: "1-3 days of work"
+
+- name: "effort: large"
+  color: "ff9800"
+  description: "About 1 week of work"
+
+- name: "effort: extra-large"
+  color: "d73a4a"
+  description: "More than 1 week of work"
+
+# Special Labels
+- name: "good first issue"
+  color: "7057ff"
+  description: "Good for newcomers"
+
+- name: "help wanted"
+  color: "008672"
+  description: "Extra attention is needed"
+
+- name: "wontfix"
+  color: "ffffff"
+  description: "This will not be worked on"
+
+- name: "duplicate"
+  color: "cfd3d7"
+  description: "This issue or pull request already exists"
+
+- name: "invalid"
+  color: "e4e669"
+  description: "This doesn't seem right"
+
+- name: "question"
+  color: "d876e3"
+  description: "Further information is requested"
